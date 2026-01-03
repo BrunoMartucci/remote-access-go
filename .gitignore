@@ -1,0 +1,12 @@
+# Binários Go
+*.exe
+
+# Cache Go
+*.test
+
+# IDEs
+.vscode/
+.idea/
+
+# SO
+.DS_Store
